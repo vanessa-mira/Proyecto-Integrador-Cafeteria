@@ -5,9 +5,10 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
-import java.time.LocalDateTime;
 import mx.edu.utez.comandas.model.mesa.Mesa;
 import mx.edu.utez.comandas.model.usuario.Usuario;
+
+import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "reservaciones")

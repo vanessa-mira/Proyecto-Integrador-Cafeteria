@@ -5,9 +5,10 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
-import java.math.BigDecimal;
 import mx.edu.utez.comandas.model.orden.Orden;
 import mx.edu.utez.comandas.model.platillo.Platillo;
+
+import java.math.BigDecimal;
 
 @Entity
 @Table(name = "detalle_orden")

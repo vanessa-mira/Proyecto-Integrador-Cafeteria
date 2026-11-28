@@ -5,9 +5,10 @@ import lombok.AllArgsConstructor;
 import lombok.Getter;
 import lombok.NoArgsConstructor;
 import lombok.Setter;
+import mx.edu.utez.comandas.model.asignacion.Asignacion;
+
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
-import mx.edu.utez.comandas.model.asignacion.Asignacion;
 
 @Entity
 @Table(name = "tickets")
